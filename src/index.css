@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#fcfcfc] text-slate-900;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply relative border border-slate-200 rounded-2xl p-6 mt-6 mb-10 bg-white;
+  }
+  
+  .section-title {
+    @apply absolute -top-3.5 left-6 bg-white px-4 py-0.5 border border-slate-200 rounded-full text-green-600 font-bold text-xs shadow-sm;
+  }
+}
+
